@@ -1,4 +1,4 @@
-date: 2023-06-20 11:32:06
+date: 2023-06-20
 
 The instructions [here](https://leanprover.github.io/lean4/doc/quickstart.html) did not work for me as I already some `elan` and `lean4` versions from contributing to `mathlib`. 
 
